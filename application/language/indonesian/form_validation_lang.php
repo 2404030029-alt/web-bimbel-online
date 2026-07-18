@@ -1,0 +1,32 @@
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+
+$lang['required'] = "Field {field} harus diisi.";
+$lang['isset'] = "Field {field} harus memiliki nilai.";
+$lang['valid_email'] = "Field {field} harus berisi alamat email yang valid.";
+$lang['valid_emails'] = "Field {field} harus berisi semua alamat email yang valid.";
+$lang['valid_url'] = "Field {field} harus berisi URL yang valid.";
+$lang['valid_ip'] = "Field {field} harus berisi IP yang valid.";
+$lang['min_length'] = "Field {field} harus memiliki minimal {param} karakter.";
+$lang['max_length'] = "Field {field} tidak boleh melebihi {param} karakter.";
+$lang['exact_length'] = "Field {field} harus tepat {param} karakter.";
+$lang['alpha'] = "Field {field} hanya boleh berisi abjad.";
+$lang['alpha_numeric'] = "Field {field} hanya boleh berisi angka dan huruf.";
+$lang['alpha_numeric_spaces'] = "Field {field} hanya boleh berisi angka, huruf, dan spasi.";
+$lang['alpha_dash'] = "Field {field} hanya boleh berisi angka, huruf, underscore dan dash.";
+$lang['numeric'] = "Field {field} harus berisi angka.";
+$lang['is_numeric'] = "Field {field} harus berisi karakter numerik.";
+$lang['integer'] = "Field {field} harus berisi integer.";
+$lang['regex_match'] = "Field {field} tidak dalam format yang benar.";
+$lang['matches'] = "Field {field} tidak cocok dengan {param}.";
+$lang['differs'] = "Field {field} harus berbeda dari {param}.";
+$lang['is_unique'] = "Field {field} sudah terdaftar.";
+$lang['is_natural'] = "Field {field} harus berisi angka positif.";
+$lang['is_natural_no_zero'] = "Field {field} harus berisi angka lebih besar dari nol.";
+$lang['decimal'] = "Field {field} harus berisi angka desimal.";
+$lang['less_than'] = "Field {field} harus kurang dari {param}.";
+$lang['less_than_equal_to'] = "Field {field} harus kurang dari atau sama dengan {param}.";
+$lang['greater_than'] = "Field {field} harus lebih besar dari {param}.";
+$lang['greater_than_equal_to'] = "Field {field} harus lebih besar dari atau sama dengan {param}.";
+$lang['error_message_not_set'] = "Tidak bisa menemukan pesan error untuk field {field}.";
+$lang['in_list'] = "Field {field} harus salah satu dari: {param}.";
